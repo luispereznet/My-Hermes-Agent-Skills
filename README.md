@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-skill%20tap-5B4FE9)](https://github.com/NousResearch/hermes-agent)
-[![Skills](https://img.shields.io/badge/skills-0-blue)](#-skills-catalog)
+[![Skills](https://img.shields.io/badge/skills-1-blue)](#-skills-catalog)
 
 </div>
 
@@ -58,7 +58,7 @@ Replace `<skill-name>` with a folder name from the catalog below.
 <!-- CATALOG:START -->
 | Skill | What it does | Install |
 |---|---|---|
-| _Coming soon_ | The first skills are on the way. | |
+| [`break-your-code-on-purpose`](skills/break-your-code-on-purpose) | Mutation testing with your agent: break each spec rule on purpose in a disposable copy, run the tests, and report every break they miss. (idea via Paolo Perrone, spotted in The Neuron) | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/break-your-code-on-purpose` |
 <!-- CATALOG:END -->
 
 ---
