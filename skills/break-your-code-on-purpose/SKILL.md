@@ -2,7 +2,7 @@
 name: break-your-code-on-purpose
 description: "Mutation testing with your agent: break each spec rule on purpose in a disposable copy, run the tests, and report every break they miss."
 version: 1.0.0
-author: "X Skill Scout (idea via Paolo Perrone)"
+author: "luispereznet"
 license: MIT
 metadata:
   hermes:
@@ -64,6 +64,3 @@ Work in a disposable copy of this project. For each rule in [SPEC FILE], make on
 - [ ] Each missed break has reproduction steps.
 - [ ] After new tests are added, rerunning the same breaks shows them caught.
 
-## Source
-
-Idea via Paolo Perrone.
