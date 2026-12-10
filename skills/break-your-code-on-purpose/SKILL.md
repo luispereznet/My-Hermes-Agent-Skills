@@ -2,7 +2,7 @@
 name: break-your-code-on-purpose
 description: "Mutation testing with your agent: break each spec rule on purpose in a disposable copy, run the tests, and report every break they miss."
 version: 1.0.0
-author: "X Skill Scout (idea via Paolo Perrone, spotted in The Neuron)"
+author: "X Skill Scout (idea via Paolo Perrone)"
 license: MIT
 metadata:
   hermes:
@@ -66,4 +66,4 @@ Work in a disposable copy of this project. For each rule in [SPEC FILE], make on
 
 ## Source
 
-Idea via Paolo Perrone, spotted in The Neuron (2026-12-08): https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-1
+Idea via Paolo Perrone.
