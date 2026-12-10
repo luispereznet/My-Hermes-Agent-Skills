@@ -56,9 +56,9 @@ Replace `<skill-name>` with a folder name from the catalog below.
 ## 📚 Skills catalog
 
 <!-- CATALOG:START -->
-| Skill | What it does | Install |
-|---|---|---|
-| [`break-your-code-on-purpose`](skills/break-your-code-on-purpose) | Mutation testing with your agent: break each spec rule on purpose in a disposable copy, run the tests, and report every break they miss. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/break-your-code-on-purpose` |
+| Skill | What it does | Install | Published (PT) | Last updated (PT) |
+|---|---|---|---|---|
+| [`break-your-code-on-purpose`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/break-your-code-on-purpose) | Mutation testing with your agent: break each spec rule on purpose in a disposable copy, run the tests, and report every break they miss. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/break-your-code-on-purpose` | Dec 9, 2026 | Dec 10, 2026 |
 <!-- CATALOG:END -->
 
 ---
