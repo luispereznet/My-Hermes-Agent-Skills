@@ -1,0 +1,122 @@
+<div align="center">
+
+# 🧰 My Hermes Agent Skills
+
+### Free, model-agnostic skills for Hermes Agent, installable with one command.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-skill%20tap-5B4FE9)](https://github.com/NousResearch/hermes-agent)
+[![Skills](https://img.shields.io/badge/skills-0-blue)](#-skills-catalog)
+
+</div>
+
+---
+
+## 👋 What this is
+
+A growing collection of **free, open skills** for [Hermes Agent](https://github.com/NousResearch/hermes-agent). A skill is a small folder with a `SKILL.md` file that teaches your agent a repeatable workflow: when to use it, what it needs from you, the steps, the pitfalls, and how to check the result.
+
+- 💸 **Free for everyone.** MIT licensed, no accounts or API keys required by the skills themselves.
+- 🔌 **Not tied to one model.** Each skill is written for "your agent", with fill-in placeholders instead of vendor-specific steps.
+- 📦 **One command to install.** Use them in Hermes Agent, or in other agents that read the same `SKILL.md` format through [skills.sh](https://skills.sh).
+- 🆕 **New skills are added regularly.**
+
+---
+
+## ⚡ Quick install
+
+**Add this repo as a Hermes skill tap (once):**
+
+```bash
+hermes skills tap add luispereznet/My-Hermes-Agent-Skills
+```
+
+**Browse what's in it:**
+
+```bash
+hermes skills search "break"
+```
+
+**Install one skill in Hermes:**
+
+```bash
+hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/<skill-name>
+```
+
+**Install one skill with the skills.sh CLI (npx):**
+
+```bash
+npx skills add luispereznet/My-Hermes-Agent-Skills --skill <skill-name>
+```
+
+Replace `<skill-name>` with a folder name from the catalog below.
+
+---
+
+## 📚 Skills catalog
+
+<!-- CATALOG:START -->
+| Skill | What it does | Install |
+|---|---|---|
+| _Coming soon_ | The first skills are on the way. | |
+<!-- CATALOG:END -->
+
+---
+
+## 🗂️ Repo layout
+
+```
+My-Hermes-Agent-Skills/
+├── skills/                    # one folder per skill
+│   └── <skill-name>/
+│       └── SKILL.md           # required: the skill itself
+├── LICENSE                    # MIT
+└── README.md                  # this page
+```
+
+---
+
+## 🧩 How each skill is structured
+
+Every skill uses the same Hermes `SKILL.md` layout, so you always know where to look:
+
+```markdown
+---
+name: skill-name              # lowercase-with-hyphens, same as the folder
+description: "What it does"   # shown in skill search results
+version: 1.0.0
+author: ...
+license: MIT
+metadata:
+  hermes:
+    tags: [...]
+    related_skills: [...]
+---
+
+# Skill Title
+## When to Use
+## Quick Reference
+## Procedure
+## Pitfalls
+## Verification
+```
+
+| Section | What's in it |
+|---|---|
+| **When to Use** | The situations where the skill helps. |
+| **Quick Reference** | The inputs it needs (fill-in placeholders become named inputs) and the prompt. The agent asks for any missing input and never guesses. |
+| **Procedure** | The steps, in order. |
+| **Pitfalls** | Common mistakes to avoid. |
+| **Verification** | A checklist to prove it worked. |
+
+---
+
+## 💬 Contributing and feedback
+
+Ideas, fixes and questions are welcome: [open an issue](https://github.com/luispereznet/My-Hermes-Agent-Skills/issues).
+
+---
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Luis Perez
