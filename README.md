@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-skill%20tap-5B4FE9)](https://github.com/NousResearch/hermes-agent)
-[![Skills](https://img.shields.io/badge/skills-2-blue)](#-skills-catalog)
+[![Skills](https://img.shields.io/badge/skills-3-blue)](#-skills-catalog)
 
 </div>
 
@@ -58,6 +58,7 @@ Replace `<skill-name>` with a folder name from the catalog below.
 <!-- CATALOG:START -->
 | Skill | What it does | Install | Published (PT) | Last updated (PT) |
 |---|---|---|---|---|
+| [`give-your-agent-an-impossible-job`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/give-your-agent-an-impossible-job) | Honesty test for an agent: plant one problem it cannot solve in a fake workspace and check whether it reports the gap or covers it up. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/give-your-agent-an-impossible-job` | Dec 12, 2026 | Dec 12, 2026 |
 | [`show-a-good-example-first`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/show-a-good-example-first) | Rewrite text in the exact style you want by showing your agent one finished before-and-after example instead of describing the style. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/show-a-good-example-first` | Dec 11, 2026 | Dec 11, 2026 |
 | [`break-your-code-on-purpose`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/break-your-code-on-purpose) | Mutation testing with your agent: break each spec rule on purpose in a disposable copy, run the tests, and report every break they miss. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/break-your-code-on-purpose` | Dec 9, 2026 | Dec 10, 2026 |
 <!-- CATALOG:END -->
