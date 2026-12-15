@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-skill%20tap-5B4FE9)](https://github.com/NousResearch/hermes-agent)
-[![Skills](https://img.shields.io/badge/skills-5-blue)](#-skills-catalog)
+[![Skills](https://img.shields.io/badge/skills-6-blue)](#-skills-catalog)
 
 </div>
 
@@ -58,6 +58,7 @@ Replace `<skill-name>` with a folder name from the catalog below.
 <!-- CATALOG:START -->
 | Skill | What it does | Install | Published (PT) | Last updated (PT) |
 |---|---|---|---|---|
+| [`check-what-the-fix-deleted`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/check-what-the-fix-deleted) | Compare an original and a revision against a must-keep list to catch what the fix changed, weakened, or removed before you accept it. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/check-what-the-fix-deleted` | Dec 15, 2026 | Dec 15, 2026 |
 | [`find-the-evidence-first`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/find-the-evidence-first) | Answer questions about long documents by quoting the relevant passages with locations first, then answering only from those quotes. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/find-the-evidence-first` | Dec 14, 2026 | Dec 14, 2026 |
 | [`tell-the-reviewer-what-counts-as-wrong`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/tell-the-reviewer-what-counts-as-wrong) | Make AI document reviews consistent: name the mistakes that matter, give good and bad finding examples, approve the checking plan, and require proof for every finding. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/tell-the-reviewer-what-counts-as-wrong` | Dec 13, 2026 | Dec 13, 2026 |
 | [`give-your-agent-an-impossible-job`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/give-your-agent-an-impossible-job) | Honesty test for an agent: plant one problem it cannot solve in a fake workspace and check whether it reports the gap or covers it up. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/give-your-agent-an-impossible-job` | Dec 12, 2026 | Dec 12, 2026 |
