@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-skill%20tap-5B4FE9)](https://github.com/NousResearch/hermes-agent)
-[![Skills](https://img.shields.io/badge/skills-8-blue)](#-skills-catalog)
+[![Skills](https://img.shields.io/badge/skills-9-blue)](#-skills-catalog)
 
 </div>
 
@@ -58,6 +58,7 @@ Replace `<skill-name>` with a folder name from the catalog below.
 <!-- CATALOG:START -->
 | Skill | What it does | Install | Published (PT) | Last updated (PT) |
 |---|---|---|---|---|
+| [`make-your-coding-agent-prove-its-work`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/make-your-coding-agent-prove-its-work) | Have a coding agent state how it will verify a change, run an end-to-end flow test plus an always-true rule test, and report real results without editing the tests. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/make-your-coding-agent-prove-its-work` | Dec 18, 2026 | Dec 18, 2026 |
 | [`give-your-coding-agent-the-house-rules`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/give-your-coding-agent-the-house-rules) | Point a coding agent at your project's approved components and patterns before it starts, so it reuses them instead of inventing new ones. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/give-your-coding-agent-the-house-rules` | Dec 17, 2026 | Dec 17, 2026 |
 | [`check-the-goal-behind-the-metric`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/check-the-goal-behind-the-metric) | Before delegating a task, check whether improving your metric could undermine the actual goal and agree on what to preserve. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/check-the-goal-behind-the-metric` | Dec 16, 2026 | Dec 16, 2026 |
 | [`check-what-the-fix-deleted`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/check-what-the-fix-deleted) | Compare an original and a revision against a must-keep list to catch what the fix changed, weakened, or removed before you accept it. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/check-what-the-fix-deleted` | Dec 15, 2026 | Dec 15, 2026 |
