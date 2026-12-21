@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-skill%20tap-5B4FE9)](https://github.com/NousResearch/hermes-agent)
-[![Skills](https://img.shields.io/badge/skills-11-blue)](#-skills-catalog)
+[![Skills](https://img.shields.io/badge/skills-12-blue)](#-skills-catalog)
 
 </div>
 
@@ -58,6 +58,7 @@ Replace `<skill-name>` with a folder name from the catalog below.
 <!-- CATALOG:START -->
 | Skill | What it does | Install | Published (PT) | Last updated (PT) |
 |---|---|---|---|---|
+| [`turn-a-mistake-into-a-regression-check`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/turn-a-mistake-into-a-regression-check) | Turn an agent's mistake into a saved check for your instructions, change only the instruction that caused it, and rerun the task against the same criteria. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/turn-a-mistake-into-a-regression-check` | Dec 21, 2026 | Dec 21, 2026 |
 | [`revise-a-draft-in-two-passes`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/revise-a-draft-in-two-passes) | Edit a draft in two separate passes: first fix structure and content, then fix wording and tone, so each pass has one job. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/revise-a-draft-in-two-passes` | Dec 20, 2026 | Dec 20, 2026 |
 | [`check-the-translation-not-just-the-answer`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/check-the-translation-not-just-the-answer) | Before trusting an answer, have the agent restate the task, list its assumptions and show how it interpreted each requirement, then confirm that reading before acting. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/check-the-translation-not-just-the-answer` | Dec 19, 2026 | Dec 19, 2026 |
 | [`make-your-coding-agent-prove-its-work`](https://github.com/luispereznet/My-Hermes-Agent-Skills/tree/main/skills/make-your-coding-agent-prove-its-work) | Have a coding agent state how it will verify a change, run an end-to-end flow test plus an always-true rule test, and report real results without editing the tests. | `hermes skills install luispereznet/My-Hermes-Agent-Skills/skills/make-your-coding-agent-prove-its-work` | Dec 18, 2026 | Dec 18, 2026 |
